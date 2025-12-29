@@ -79,7 +79,7 @@ bool login()
 
             if (savedPassword == name && savedGmail == gmail)
             {
-                cout << "You have logged in successfully!" << endl;
+                cout << "You have Logged in successfully!" << endl;
                 password = true;
                 break;
             }
