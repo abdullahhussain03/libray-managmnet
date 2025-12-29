@@ -1,0 +1,38 @@
+[
+    {
+        "AUTHOR": "abd",
+        "COPIES": 40,
+        "ID": 1,
+        "NAME": "harry"
+    },
+    {
+        "AUTHOR": "kjh",
+        "COPIES": 31,
+        "ID": 2,
+        "NAME": "manto"
+    },
+    {
+        "AUTHOR": "shinigami",
+        "COPIES": 45,
+        "ID": 3,
+        "NAME": "berserk"
+    },
+    {
+        "AUTHOR": "tanjiro",
+        "COPIES": 30,
+        "ID": 4,
+        "NAME": "vagabond"
+    },
+    {
+        "AUTHOR": "abd",
+        "COPIES": 50,
+        "ID": 5,
+        "NAME": "manto"
+    },
+    {
+        "AUTHOR": "lpc",
+        "COPIES": 25,
+        "ID": 6,
+        "NAME": "bbc"
+    }
+]
